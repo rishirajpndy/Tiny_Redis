@@ -1,0 +1,11 @@
+# Build artifacts
+tinyredis.exe
+tinyredis.obj
+*.exe
+*.obj
+
+# Logs
+server.log
+
+# IDE
+.vscode/
